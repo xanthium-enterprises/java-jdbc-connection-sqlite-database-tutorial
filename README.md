@@ -1,1 +1,1 @@
-# java-jdbc-connection-sqlite-database-tutorial
+# Java JDBC Connection to Sqlite3 Database CRUD Operstion Tutorial
