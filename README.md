@@ -1,5 +1,7 @@
 # Java JDBC Connection to Sqlite3 Database CRUD Operstion Tutorial
 
+Here we will be using the JDBC from xerial 
+
 
 ## Online Tutorial Website 
 
