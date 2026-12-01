@@ -24,7 +24,7 @@ public class JavaSqliteDbConnect
 		try(Connection sqlite_conn = DriverManager.getConnection(SqliteDbUrl))
 		{
 			System.out.println("Connected to SQLite database!");
-			System.out.println("Is the Connection to the Database Closed " + sqlite_conn.isClosed());
+			System.out.println("Is the Connection to the Database Closed =  " + sqlite_conn.isClosed());
 		}
 		catch (Exception e) 
 		{
