@@ -27,3 +27,5 @@ you can find the Complete JDBC Java SQLite Database programming Tutorial along w
 - [Download SQLite JDBC driver from xerial](https://github.com/xerial/sqlite-jdbc)
 - [Download DB Browser for Database Visualization](https://sqlitebrowser.org/dl/)
 
+## SQL Query Gists used 
+
