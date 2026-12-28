@@ -26,6 +26,7 @@ you can find the Complete JDBC Java SQLite Database programming Tutorial along w
 - [Download Java JDK from Oracle's Website](https://www.oracle.com/in/java/technologies/downloads/) for compiling and running Java Files
 - [Download SQLite JDBC driver from xerial](https://github.com/xerial/sqlite-jdbc)
 - [Download DB Browser for Database Visualization](https://sqlitebrowser.org/dl/)
+- [Freeplane](https://en.wikipedia.org/wiki/Freeplane) is a free, open source software application for creating mind maps (diagrams of connections between ideas), and electronic outlines.
 
 ## SQL Query Gists used 
 
