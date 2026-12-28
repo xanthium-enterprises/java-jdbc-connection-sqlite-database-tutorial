@@ -1,4 +1,4 @@
-# Java JDBC Connection to Sqlite3 Database CRUD Operstion Tutorial
+# Java JDBC Connection to Sqlite3 Database CRUD Operation Tutorial
 In this beginner friendly tutorial ,you will learn how to connect with an SQLite Database from Java Language using the xerial SQLite JDBC driver and perform basic CRUD operations like 
 - How to create a connection object to SQLite Database from Java Language
 - Creating a Table inside a SQLite Database using Java Language
@@ -7,6 +7,9 @@ In this beginner friendly tutorial ,you will learn how to connect with an SQLite
 - Deleting data from your SQLite Database using Java JDBC API
 
 Here we will be using the [SQLite JDBC driver from xerial](https://github.com/xerial/sqlite-jdbc) 
+
+- The whole tutorial will be done using command line and JDK 
+- A Practice SQLite Database is also included in the Repo
 
 Here we will also explain the major classes/interfaces in the Java JDBC API  and the their corresponding methods used for interacting with the SQLite Database in detail.
 
