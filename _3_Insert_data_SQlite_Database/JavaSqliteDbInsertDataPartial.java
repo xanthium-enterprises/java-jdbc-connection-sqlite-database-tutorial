@@ -1,15 +1,15 @@
-// JavaSqliteDbInsertData.java
-// Java Code to INSERT data into SQLite Database on Disk using JDBC API 
+// JavaSqliteDbInsertDataPartial.java
+// Java Code to INSERT some data into SQLite Database on Disk using JDBC API 
 // (c) 2026 www.xanthium.in
 
 // Make sure that SQLite JDBC Driver (.jar) is in the same directory as the .java file 
 
 // Run the code after compiling
-// java -classpath ".;sqlite-jdbc-3.51.2.0.jar" JavaSqliteDbInsertData   # in Windows
-// java -classpath ".:sqlite-jdbc-3.51.2.0.jar" JavaSqliteDbInsertData   # in macOS or Linux
+// java -classpath ".;sqlite-jdbc-3.51.2.0.jar" JavaSqliteDbInsertDataPartial   # in Windows
+// java -classpath ".:sqlite-jdbc-3.51.2.0.jar" JavaSqliteDbInsertDataPartial   # in macOS or Linux
 
 // For No Warnings 
-// java --enable-native-access=ALL-UNNAMED -classpath ".;sqlite-jdbc-3.51.2.0.jar" JavaSqliteDbInsertData
+// java --enable-native-access=ALL-UNNAMED -classpath ".;sqlite-jdbc-3.51.2.0.jar" JavaSqliteDbInsertDataPartial
 
 
 import java.sql.*;
