@@ -66,6 +66,6 @@ Here we will be learning about the following classes interfaces and methods prov
 - [Freeplane](https://en.wikipedia.org/wiki/Freeplane) is a free, open source software application for creating mind maps (diagrams of connections between ideas), and electronic outlines.
 
 ## Free Practice SQLite Database
-[](/Images/)
+![Free Practice SQLite Database](/Images/testdb.png)
 ## SQL Query Gists used 
 
