@@ -74,5 +74,10 @@ Here we will be learning about the following classes interfaces and methods prov
 
 ## Free Practice SQLite Database
 ![Free Practice SQLite Database](/Images/testdb.png)
+
 ## SQL Query Gists used 
+- [SQL Code for creating a table inside SQLite Database using Java JDBC API](https://gist.github.com/xanthium-enterprises/3a92236a82d9ec722074615c270a294b)
+- [SQL Code for INSERT DATA INTO SQLite Database students](https://gist.github.com/xanthium-enterprises/3a92236a82d9ec722074615c270a294b)
+- [SQL query to Read data from SQLite Database using Java JDBC API](https://gist.github.com/xanthium-enterprises/387ad18158a15c432670b4751dfbe147)
+- [Updating Records in a SQLite Database Using Java JDBC API](https://gist.github.com/xanthium-enterprises/9addf68ad989070d49ebe8aa40cf35f5)
 
