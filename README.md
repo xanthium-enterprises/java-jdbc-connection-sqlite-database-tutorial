@@ -1,4 +1,5 @@
 # Java JDBC Connection to Sqlite3 Database CRUD Operation Tutorial
+![Java JDBC Connection to Sqlite3 Database CRUD Operation Tutorial](Images/jdbc-block-diagram-2.png)
 In this beginner friendly tutorial ,you will learn how to connect with an SQLite Database from Java Language using the xerial SQLite JDBC driver and perform basic CRUD operations like 
 - How to create a java jdbc connection url string to communicate with SQLite database
 - How to create a connection object to SQLite Database from Java Language
@@ -13,6 +14,8 @@ Here we will be using the [SQLite JDBC driver from xerial](https://github.com/xe
 - The whole tutorial will be done using command line and JDK 
 - A Practice SQLite Database is also included in the Repo
 
+- ![](Images/compiling-java-sqlite-jdbc-windows11.jpg)
+- ![](Images/reading-data-from-sqlite-db-using-java.png)
 Here we will also explain the major classes/interfaces in the Java JDBC API  and the their corresponding methods used for interacting with the SQLite Database in detail.
 
 ## Online Tutorial Website 
@@ -48,14 +51,18 @@ Throughout this tutorial, we will cover the following topics:
 Here we will be learning about the following classes interfaces and methods provided by the JDBC
 - **DriverManager Class**
   - Manages JDBC database drivers and provides methods to establish connections to databases.
+  - ![DriverManager Class](Images/jdbc-connection-classes-mind-map.png)
 - **Connection Interface**
   - Represents an active connection between a Java application and a database.
+  - ![Connection Interface](Images/jdbc-connection-object-mm.png)
 - **Statement	Interface**
   - Used to execute static SQL statements such as CREATE, INSERT, UPDATE, and DELETE.
 - **PreparedStatement	Interface**
   - Used to execute parameterized SQL statements. It helps prevent SQL injection and makes it easier to execute queries with dynamic values.
+  -  ![PreparedStatement Interface](Images/preparedstement-methods-mindmap.jpg)
 - **ResultSet Interface**
   - Represents the tabular data returned by a SQL SELECT query and provides methods to retrieve individual column values.
+  -  ![Connection Interface](Images/resultset-interface-2.jpg)
 - **SQLException Class**
   - An exception class used to handle database-related errors that occur during JDBC operations.
 
